@@ -1,35 +1,55 @@
 <div align="center">
 
-<img src="assets/seal.svg" width="150" alt="Seal of Khoshimov Shukhratbek" />
+<img src="assets/banner.svg" width="100%" alt="Khoshimov Shukhratbek &quot;Bruce&quot; — AI Agentic Software Engineer" />
 
-# Khoshimov Shukhratbek "Bruce"
+<br /><br />
 
-**AI Agentic Software Engineer**
+<a href="https://mipuxen.github.io/strandlight/"><img src="https://img.shields.io/badge/Strandlight-Live_demo-FF4FD8?style=for-the-badge&labelColor=05060F" alt="Strandlight live demo" /></a>
+<a href="https://github.com/mipuxen?tab=repositories"><img src="https://img.shields.io/badge/Projects-Repositories-7CF7FF?style=for-the-badge&labelColor=05060F" alt="Repositories" /></a>
+<a href="https://github.com/mipuxen/strandlight#how-it-was-built"><img src="https://img.shields.io/badge/How_I_build-With_AI_agents-FFC857?style=for-the-badge&labelColor=05060F" alt="How I build" /></a>
 
-I design products and build them with AI agents: spec first, decisions with reasons, every line reviewed, security from day one.
+<img src="https://img.shields.io/badge/Open_to-Remote_roles-2ea44f?labelColor=333" alt="Open to remote roles" />
+<img src="https://img.shields.io/badge/Based_in-South_Korea-1f6feb?labelColor=333" alt="Based in South Korea" />
+<img src="https://komarev.com/ghpvc/?username=mipuxen&label=Profile%20views&color=8957e5&style=flat" alt="Profile views" />
 
 </div>
 
 ---
 
+### 🧑‍💻 About me
+
+I design products and build them with AI agents, from the first spec to a live, documented release.
+
+- ✦ **Creator of [Strandlight](https://github.com/mipuxen/strandlight)**, a browser instrument where you draw strings of light in the air with your hands and play them
+- 🤖 I like the space where **AI agents meet real products**: I direct tools like Claude, review every stage and can explain every line
+- 🔐 I treat **privacy and security as requirements**: least data, strict CSP, pinned dependencies, tests in CI
+- 🌍 Open to **remote full-stack / AI engineering roles**
+
+```yaml
+engineer:
+  name: "Khoshimov Shukhratbek"
+  alias: "Bruce"
+  title: "AI Agentic Software Engineer"
+  focus:
+    - "Agentic development: spec → agents → review → release"
+    - "Interactive web: real-time input, Web Audio, WebGL, hand tracking"
+    - "Full-stack TypeScript: React, Next.js, Node.js"
+  workflow: ["spec first", "decisions with reasons", "every line reviewed", "security from day one"]
+  languages: ["Uzbek (native)", "Korean (fluent, TOPIK 6)", "English (fluent)", "Russian (basic)"]
+  open_to: "Remote roles worldwide"
+```
+
 ### ✦ Featured: Strandlight
 
 <a href="https://mipuxen.github.io/strandlight/"><img src="assets/strandlight.png" alt="Strandlight" /></a>
 
-**Draw strings of light in the air with your hands, then play them.** A browser instrument powered by webcam hand tracking: the length of each string sets its voice, sound is synthesized in code, and the camera never leaves your device.
+**Draw strings of light in the air with your hands, then play them.** The length of each string sets its voice, all sound is synthesized in code, and the camera never leaves your device.
 
-TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 · 12 languages · MIDI/OSC
+TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 bloom · 12 languages · MIDI / OSC
 
 [▶ Play the demo](https://mipuxen.github.io/strandlight/) · [Source](https://github.com/mipuxen/strandlight) · [How it was built](https://github.com/mipuxen/strandlight#how-it-was-built)
 
-### How I work
-
-1. **Spec before code.** Every project starts with a written spec where each open question is decided on purpose.
-2. **AI as a pair-programmer, not autopilot.** I direct agents like Claude, review every stage and can explain every line.
-3. **Security and privacy as requirements.** Least data, strict CSP, pinned dependencies, tests in CI.
-4. **Ship it.** Live demos, clean commit history, docs that someone else can follow.
-
-### Projects
+### 🗂 Projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -40,25 +60,29 @@ TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 ·
 | [**Motorcycle Animation**](https://github.com/mipuxen/Motorcycle-Animation) | Animated SVG motorcycle with five color themes | HTML, CSS, GSAP |
 | [**Stark Calculator**](https://github.com/mipuxen/Ironman-Animation-Calculator) | Iron Man / J.A.R.V.I.S. themed calculator | Vanilla JS |
 
-### Toolbox
+### 🛠 Tech stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=fff)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=fff)
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff)
-![three.js](https://img.shields.io/badge/three.js-000?logo=threedotjs&logoColor=fff)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=fff)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=fff)
-![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+**Languages & frameworks**
 
-### Languages
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,vite,threejs,html,css&perline=9" alt="TypeScript, JavaScript, React, Next.js, Node.js, Vite, three.js, HTML, CSS" />
 
-Uzbek (native) · Korean (fluent, TOPIK 6) · English (fluent) · Russian (basic)
+**Tools & delivery**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,figma,vscode&perline=9" alt="Git, GitHub, GitHub Actions, Vercel, Figma, VS Code" />
+
+Also: Claude (agentic development) · MediaPipe · Web Audio · WebGL2 · GSAP · Vitest
+
+### 🧭 How I work
+
+1. **Spec before code.** Every project starts with a written spec where each open question is decided on purpose.
+2. **AI as a pair-programmer, not autopilot.** Agents write fast; I set direction, review every stage and own the result.
+3. **Verified, not assumed.** Unit tests, browser smoke tests and CI gates before anything ships.
+4. **Ship it.** Live demos, clean commit history, docs that someone else can follow.
 
 ---
 
 <div align="center">
-<sub>Building in public · <a href="https://github.com/mipuxen">github.com/mipuxen</a></sub>
+<img src="assets/seal.svg" width="90" alt="KS seal" />
+<br />
+<sub>Ask me about agentic development, interactive web and building in public.</sub>
 </div>

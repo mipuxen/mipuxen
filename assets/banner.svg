@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Khoshimov Shukhratbek &quot;Bruce&quot; — AI Agentic Software Engineer">
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF4FD8"/><stop offset="0.5" stop-color="#7CF7FF"/><stop offset="1" stop-color="#FFC857"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C9F9FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.22" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF4FD8" stop-opacity="0.22"/><stop offset="1" stop-color="#05060F" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+
+  <rect width="1200" height="380" rx="24" fill="#05060F"/>
+  <rect width="1200" height="380" rx="24" fill="url(#glow)"/>
+
+  <!-- strings of light: a soft glow copy under each, gently vibrating -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#FF4FD8">
+      <path d="M 40 350 Q 120 200 300 30" stroke-width="10" opacity="0.25" filter="url(#blur)">
+        <animate attributeName="d" dur="2.4s" repeatCount="indefinite" values="M 40 350 Q 120 200 300 30;M 40 350 Q 132 208 300 30;M 40 350 Q 110 192 300 30;M 40 350 Q 120 200 300 30"/>
+      </path>
+      <path d="M 40 350 Q 120 200 300 30" stroke-width="2.2">
+        <animate attributeName="d" dur="2.4s" repeatCount="indefinite" values="M 40 350 Q 120 200 300 30;M 40 350 Q 132 208 300 30;M 40 350 Q 110 192 300 30;M 40 350 Q 120 200 300 30"/>
+      </path>
+    </g>
+    <g stroke="#7CF7FF">
+      <path d="M 1150 60 Q 1040 170 900 340" stroke-width="10" opacity="0.22" filter="url(#blur)">
+        <animate attributeName="d" dur="3.1s" repeatCount="indefinite" values="M 1150 60 Q 1040 170 900 340;M 1150 60 Q 1028 162 900 340;M 1150 60 Q 1050 178 900 340;M 1150 60 Q 1040 170 900 340"/>
+      </path>
+      <path d="M 1150 60 Q 1040 170 900 340" stroke-width="2">
+        <animate attributeName="d" dur="3.1s" repeatCount="indefinite" values="M 1150 60 Q 1040 170 900 340;M 1150 60 Q 1028 162 900 340;M 1150 60 Q 1050 178 900 340;M 1150 60 Q 1040 170 900 340"/>
+      </path>
+    </g>
+    <g stroke="#FFC857">
+      <path d="M 1080 330 Q 1110 250 1170 180" stroke-width="8" opacity="0.25" filter="url(#blur)"/>
+      <path d="M 1080 330 Q 1110 250 1170 180" stroke-width="1.8">
+        <animate attributeName="opacity" dur="1.8s" repeatCount="indefinite" values="1;0.55;1"/>
+      </path>
+    </g>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="40" cy="350" r="4"/><circle cx="300" cy="30" r="4"/>
+    <circle cx="1150" cy="60" r="3.5"/><circle cx="900" cy="340" r="3.5"/>
+    <circle cx="1080" cy="330" r="3"/><circle cx="1170" cy="180" r="3"/>
+  </g>
+
+  <!-- KS seal -->
+  <g transform="translate(200 190)">
+    <circle r="92" fill="#05060F"/>
+    <circle r="88" fill="none" stroke="url(#ring)" stroke-width="3"/>
+    <circle r="62" fill="none" stroke="url(#ring)" stroke-width="1.2" stroke-dasharray="2 5">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/>
+    </circle>
+    <text y="16" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="50" font-weight="700" fill="#FFFFFF">KS</text>
+    <text y="44" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="3" fill="#FFC857">2026</text>
+  </g>
+
+  <!-- name and role -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="330" y="150" font-size="20" letter-spacing="6" fill="#7CF7FF">HEY, I'M BRUCE</text>
+    <text x="328" y="212" font-size="52" font-weight="700" fill="url(#title)">Khoshimov Shukhratbek</text>
+    <text x="330" y="256" font-size="22" letter-spacing="3" fill="#FFC857">AI AGENTIC SOFTWARE ENGINEER</text>
+    <text x="330" y="296" font-size="17" fill="#EEF1FF" fill-opacity="0.72">Spec first · decisions with reasons · every line reviewed · security from day one</text>
+  </g>
+</svg>
