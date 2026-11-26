@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Khoshimov Shukhratbek &quot;Bruce&quot; — AI Agentic Software Engineer">
+  <rect width="1200" height="360" rx="20" fill="#0D1117"/>
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="20" fill="none" stroke="#30363D"/>
+
+  <!-- KS seal -->
+  <g transform="translate(200 180)" fill="none" stroke="#F5F5F5">
+    <circle r="92" stroke-width="2"/>
+    <circle r="84" stroke-width="0.75"/>
+    <circle r="56" stroke-width="0.75"/>
+  </g>
+  <text x="200" y="196" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#F5F5F5">KS</text>
+  <line x1="180" y1="210" x2="220" y2="210" stroke="#F5F5F5" stroke-width="0.75"/>
+
+  <!-- a single quiet strand -->
+  <path d="M 340 300 C 520 300, 720 286, 1110 250" fill="none" stroke="#F5F5F5" stroke-opacity="0.18" stroke-width="1.2">
+    <animate attributeName="d" dur="4s" repeatCount="indefinite"
+      values="M 340 300 C 520 300, 720 286, 1110 250;M 340 300 C 520 306, 720 280, 1110 250;M 340 300 C 520 300, 720 286, 1110 250"/>
+  </path>
+  <circle cx="340" cy="300" r="2.5" fill="#F5F5F5" fill-opacity="0.5"/>
+  <circle cx="1110" cy="250" r="2.5" fill="#F5F5F5" fill-opacity="0.5"/>
+
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="340" y="128" font-size="15" letter-spacing="5" fill="#8B949E">HEY, I'M BRUCE</text>
+    <text x="337" y="188" font-size="50" font-weight="600" letter-spacing="-0.5" fill="#F5F5F5">Khoshimov Shukhratbek</text>
+    <text x="340" y="228" font-size="17" letter-spacing="4" fill="#F5F5F5">AI AGENTIC SOFTWARE ENGINEER</text>
+    <text x="340" y="262" font-size="15" fill="#8B949E">Spec first. Every line reviewed. Security from day one.</text>
+  </g>
+</svg>

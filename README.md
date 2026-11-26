@@ -1,29 +1,32 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Khoshimov Shukhratbek &quot;Bruce&quot; — AI Agentic Software Engineer" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <img src="assets/banner-light.svg" width="100%" alt="Khoshimov Shukhratbek &quot;Bruce&quot; — AI Agentic Software Engineer" />
+</picture>
 
 <br /><br />
 
-<a href="https://mipuxen.github.io/strandlight/"><img src="https://img.shields.io/badge/Strandlight-Live_demo-FF4FD8?style=for-the-badge&labelColor=05060F" alt="Strandlight live demo" /></a>
-<a href="https://github.com/mipuxen?tab=repositories"><img src="https://img.shields.io/badge/Projects-Repositories-7CF7FF?style=for-the-badge&labelColor=05060F" alt="Repositories" /></a>
-<a href="https://github.com/mipuxen/strandlight#how-it-was-built"><img src="https://img.shields.io/badge/How_I_build-With_AI_agents-FFC857?style=for-the-badge&labelColor=05060F" alt="How I build" /></a>
+<a href="https://mipuxen.github.io/strandlight/"><img src="https://img.shields.io/badge/Strandlight-Live_demo-111111?style=for-the-badge&labelColor=444444" alt="Strandlight live demo" /></a>
+<a href="https://github.com/mipuxen?tab=repositories"><img src="https://img.shields.io/badge/Projects-Repositories-111111?style=for-the-badge&labelColor=444444" alt="Repositories" /></a>
+<a href="https://github.com/mipuxen/strandlight#how-it-was-built"><img src="https://img.shields.io/badge/How_I_build-With_AI_agents-111111?style=for-the-badge&labelColor=444444" alt="How I build" /></a>
 
-<img src="https://img.shields.io/badge/Open_to-Remote_roles-2ea44f?labelColor=333" alt="Open to remote roles" />
-<img src="https://img.shields.io/badge/Based_in-South_Korea-1f6feb?labelColor=333" alt="Based in South Korea" />
-<img src="https://komarev.com/ghpvc/?username=mipuxen&label=Profile%20views&color=8957e5&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/badge/Open_to-Remote_roles-111111?labelColor=555555" alt="Open to remote roles" />
+<img src="https://img.shields.io/badge/Based_in-South_Korea-111111?labelColor=555555" alt="Based in South Korea" />
+<img src="https://komarev.com/ghpvc/?username=mipuxen&label=Profile%20views&color=111111&style=flat" alt="Profile views" />
 
 </div>
 
 ---
 
-### 🧑‍💻 About me
+### About me
 
 I design products and build them with AI agents, from the first spec to a live, documented release.
 
-- ✦ **Creator of [Strandlight](https://github.com/mipuxen/strandlight)**, a browser instrument where you draw strings of light in the air with your hands and play them
-- 🤖 I like the space where **AI agents meet real products**: I direct tools like Claude, review every stage and can explain every line
-- 🔐 I treat **privacy and security as requirements**: least data, strict CSP, pinned dependencies, tests in CI
-- 🌍 Open to **remote full-stack / AI engineering roles**
+- **Creator of [Strandlight](https://github.com/mipuxen/strandlight)**, a browser instrument where you draw strings of light in the air with your hands and play them
+- I like the space where **AI agents meet real products**: I direct tools like Claude, review every stage and can explain every line
+- I treat **privacy and security as requirements**: least data, strict CSP, pinned dependencies, tests in CI
+- Open to **remote full-stack / AI engineering roles**
 
 ```yaml
 engineer:
@@ -39,7 +42,7 @@ engineer:
   open_to: "Remote roles worldwide"
 ```
 
-### ✦ Featured: Strandlight
+### Featured: Strandlight
 
 <a href="https://mipuxen.github.io/strandlight/"><img src="assets/strandlight.png" alt="Strandlight" /></a>
 
@@ -49,7 +52,7 @@ TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 bl
 
 [▶ Play the demo](https://mipuxen.github.io/strandlight/) · [Source](https://github.com/mipuxen/strandlight) · [How it was built](https://github.com/mipuxen/strandlight#how-it-was-built)
 
-### 🗂 Projects
+### Projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -60,19 +63,25 @@ TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 bl
 | [**Motorcycle Animation**](https://github.com/mipuxen/Motorcycle-Animation) | Animated SVG motorcycle with five color themes | HTML, CSS, GSAP |
 | [**Stark Calculator**](https://github.com/mipuxen/Ironman-Animation-Calculator) | Iron Man / J.A.R.V.I.S. themed calculator | Vanilla JS |
 
-### 🛠 Tech stack
+### Tech stack
 
 **Languages & frameworks**
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,vite,threejs,html,css&perline=9" alt="TypeScript, JavaScript, React, Next.js, Node.js, Vite, three.js, HTML, CSS" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,vite,threejs,html,css&perline=9&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,vite,threejs,html,css&perline=9&theme=light" alt="TypeScript, JavaScript, React, Next.js, Node.js, Vite, three.js, HTML, CSS" />
+</picture>
 
 **Tools & delivery**
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,figma,vscode&perline=9" alt="Git, GitHub, GitHub Actions, Vercel, Figma, VS Code" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,vercel,figma,vscode&perline=9&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,figma,vscode&perline=9&theme=light" alt="Git, GitHub, GitHub Actions, Vercel, Figma, VS Code" />
+</picture>
 
 Also: Claude (agentic development) · MediaPipe · Web Audio · WebGL2 · GSAP · Vitest
 
-### 🧭 How I work
+### How I work
 
 1. **Spec before code.** Every project starts with a written spec where each open question is decided on purpose.
 2. **AI as a pair-programmer, not autopilot.** Agents write fast; I set direction, review every stage and own the result.
@@ -82,7 +91,10 @@ Also: Claude (agentic development) · MediaPipe · Web Audio · WebGL2 · GSAP �
 ---
 
 <div align="center">
-<img src="assets/seal.svg" width="90" alt="KS seal" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/seal-dark.svg" />
+  <img src="assets/seal-light.svg" width="90" alt="KS seal" />
+</picture>
 <br />
 <sub>Ask me about agentic development, interactive web and building in public.</sub>
 </div>
