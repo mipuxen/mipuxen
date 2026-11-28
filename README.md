@@ -47,7 +47,7 @@ engineer:
 
 **Draw strings of light in the air with your hands, then play them.** The length of each string sets its voice, all sound is synthesized in code, and the camera never leaves your device.
 
-TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 bloom · 12 languages · MIDI / OSC
+TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 bloom · 13 languages · MIDI / OSC
 
 [▶ Play the demo](https://mipuxen.github.io/strandlight/) · [Source](https://github.com/mipuxen/strandlight) · [How it was built](https://github.com/mipuxen/strandlight#how-it-was-built)
 
@@ -82,11 +82,18 @@ TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 bl
 
 Also: Claude (agentic development) · MediaPipe · Web Audio · WebGL2 · GSAP · Vitest
 
+### Learning
+
+| Program | When | Status |
+| --- | --- | --- |
+| **Agentic Fullstack & AI Engineering** · Devex Academy, group MIT-A12 | Nov 2026 – May 2027 | In progress |
+| **Frontend Web Development (Foundation)** · Mashaqqat, group Flexy-23 | Aug – Oct 2026 | Completed · final project: [Zenmart](https://github.com/mipuxen/Zenmart) |
+
 ### How I work
 
 1. **Spec before code.** Every project starts with a written spec where each open question is decided on purpose.
 2. **AI as a pair-programmer, not autopilot.** Agents write fast; I set direction, review every stage and own the result.
-3. **Verified, not assumed.** Unit tests, browser smoke tests and CI gates before anything ships.
+3. **Verified, not assumed.** Unit tests, CI gates and CodeQL before anything ships, and a README that says plainly what is and is not tested yet.
 4. **Ship it.** Live demos, clean commit history, docs that someone else can follow.
 
 ---
