@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <img src="assets/banner-light.svg" width="100%" alt="Khoshimov Shukhratbek &quot;Bruce&quot; — AI Agentic Software Engineer" />
+  <img src="assets/banner-light.svg" width="100%" alt="Khoshimov Shukhratbek &quot;Bruce&quot; — learning to become an AI Agentic Software Engineer" />
 </picture>
 
 <br /><br />

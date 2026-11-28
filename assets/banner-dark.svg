@@ -1,4 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Khoshimov Shukhratbek &quot;Bruce&quot; — AI Agentic Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Khoshimov Shukhratbek &quot;Bruce&quot; — learning to become an AI Agentic Software Engineer">
+  <defs>
+    <clipPath id="type">
+      <rect x="336" y="200" width="0" height="40">
+        <animate attributeName="width" begin="1.1s" dur="2.4s" values="0;17;35;52;70;87;105;122;140;157;174;192;209;227;244;262;279;297;314;331;349;366;384;401;419;436;454;471;489;506;523;541;558;576;593;611;628;646;663;680;698;715;733;750;768;785;803;820" calcMode="discrete" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
   <rect width="1200" height="360" rx="20" fill="#0D1117"/>
   <rect x="0.5" y="0.5" width="1199" height="359" rx="20" fill="none" stroke="#30363D"/>
 
@@ -20,9 +27,31 @@
   <circle cx="1110" cy="250" r="2.5" fill="#F5F5F5" fill-opacity="0.5"/>
 
   <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
-    <text x="340" y="128" font-size="15" letter-spacing="5" fill="#8B949E">HEY, I'M BRUCE</text>
-    <text x="337" y="188" font-size="50" font-weight="600" letter-spacing="-0.5" fill="#F5F5F5">Khoshimov Shukhratbek</text>
-    <text x="340" y="228" font-size="17" letter-spacing="4" fill="#F5F5F5">AI AGENTIC SOFTWARE ENGINEER</text>
-    <text x="340" y="262" font-size="15" fill="#8B949E">Spec first. Every line reviewed. Security from day one.</text>
+    <!-- 1. lines appear one after another -->
+    <text x="340" y="128" font-size="15" letter-spacing="5" fill="#8B949E" opacity="0">HEY, I'M BRUCE
+      <animate attributeName="opacity" begin="0.1s" dur="0.5s" from="0" to="1" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" begin="0.1s" dur="0.5s" from="0 8" to="0 0" fill="freeze"/>
+    </text>
+    <text x="337" y="188" font-size="50" font-weight="600" letter-spacing="-0.5" fill="#F5F5F5" opacity="0">Khoshimov Shukhratbek
+      <animate attributeName="opacity" begin="0.5s" dur="0.6s" from="0" to="1" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" begin="0.5s" dur="0.6s" from="0 8" to="0 0" fill="freeze"/>
+    </text>
+
+    <!-- 2. the title types itself, the cursor keeps blinking -->
+    <text x="340" y="228" font-size="17" letter-spacing="4" clip-path="url(#type)"><tspan fill="#8B949E">LEARNING TO BECOME </tspan><tspan fill="#F5F5F5">AI AGENTIC SOFTWARE ENGINEER</tspan><tspan fill="#F5F5F5">&#160;&#9612;<animate attributeName="opacity" begin="3.5s" dur="1s" values="1;0;1" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
+
+    <!-- 3. the bottom line takes turns, three lines, 5 s each -->
+    <g opacity="0">
+      <animate attributeName="opacity" begin="3.6s" dur="0.6s" from="0" to="1" fill="freeze"/>
+      <text x="340" y="262" font-size="15" fill="#8B949E">Spec first. Every line reviewed. Security from day one.
+        <animate attributeName="opacity" begin="3.6s" dur="15s" values="1;1;0;0;1" keyTimes="0;0.3;0.333;0.967;1" repeatCount="indefinite"/>
+      </text>
+      <text x="340" y="262" font-size="15" fill="#8B949E" opacity="0">MIT-A12 student. Learning every day, one project at a time.
+        <animate attributeName="opacity" begin="3.6s" dur="15s" values="0;0;1;1;0;0" keyTimes="0;0.3;0.333;0.633;0.667;1" repeatCount="indefinite"/>
+      </text>
+      <text x="340" y="262" font-size="15" fill="#8B949E" opacity="0">Small steps, every day.
+        <animate attributeName="opacity" begin="3.6s" dur="15s" values="0;0;1;1;0" keyTimes="0;0.633;0.667;0.967;1" repeatCount="indefinite"/>
+      </text>
+    </g>
   </g>
 </svg>
