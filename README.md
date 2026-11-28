@@ -11,7 +11,7 @@
 <a href="https://github.com/mipuxen?tab=repositories"><img src="https://img.shields.io/badge/Projects-Repositories-111111?style=for-the-badge&labelColor=444444" alt="Repositories" /></a>
 <a href="https://github.com/mipuxen/strandlight#how-it-was-built"><img src="https://img.shields.io/badge/How_I_build-With_AI_agents-111111?style=for-the-badge&labelColor=444444" alt="How I build" /></a>
 
-<img src="https://img.shields.io/badge/Open_to-Remote_roles-111111?labelColor=555555" alt="Open to remote roles" />
+<img src="https://img.shields.io/badge/Learning_at-Devex_MIT--A12-111111?labelColor=555555" alt="Learning at Devex MIT-A12" />
 <img src="https://img.shields.io/badge/Based_in-South_Korea-111111?labelColor=555555" alt="Based in South Korea" />
 <img src="https://komarev.com/ghpvc/?username=mipuxen&label=Profile%20views&color=111111&style=flat" alt="Profile views" />
 
@@ -26,20 +26,20 @@ I design products and build them with AI agents, from the first spec to a live, 
 - **Creator of [Strandlight](https://github.com/mipuxen/strandlight)**, a browser instrument where you draw strings of light in the air with your hands and play them
 - I like the space where **AI agents meet real products**: I direct tools like Claude, review every stage and can explain every line
 - I treat **privacy and security as requirements**: least data, strict CSP, pinned dependencies, tests in CI
-- Open to **remote full-stack / AI engineering roles**
+- Currently **learning at Devex Academy (MIT-A12)**: one project at a time
 
 ```yaml
 engineer:
   name: "Khoshimov Shukhratbek"
   alias: "Bruce"
-  title: "AI Agentic Software Engineer"
+  title: "Learning to become an AI Agentic Software Engineer"
   focus:
     - "Agentic development: spec → agents → review → release"
     - "Interactive web: real-time input, Web Audio, WebGL, hand tracking"
     - "Full-stack TypeScript: React, Next.js, Node.js"
   workflow: ["spec first", "decisions with reasons", "every line reviewed", "security from day one"]
   languages: ["Uzbek (native)", "Korean (fluent, TOPIK 6)", "English (fluent)", "Russian (basic)"]
-  open_to: "Remote roles worldwide"
+  learning_at: "Devex Academy, MIT-A12 (Nov 2026 – May 2027)"
 ```
 
 ### Featured: Strandlight
