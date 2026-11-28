@@ -68,9 +68,11 @@ TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 bl
 **Languages & frameworks**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,vite,threejs,html,css&perline=9&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,vite,threejs,html,css&perline=9&theme=light" alt="TypeScript, JavaScript, React, Next.js, Node.js, Vite, three.js, HTML, CSS" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,vite,threejs,html,css&perline=10&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,vite,threejs,html,css&perline=10&theme=light" alt="TypeScript, JavaScript, React, Next.js, Node.js, NestJS, Vite, three.js, HTML, CSS" />
 </picture>
+
+<sub>Node.js and NestJS: learning at Devex Academy (MIT-A12), in progress.</sub>
 
 **Tools & delivery**
 
