@@ -41,13 +41,18 @@ engineer:
   learning_at: "Devex Academy, MIT-A12 (Nov 2026 – May 2027)"
 ```
 
-### Featured: Strandlight
+### <img src="assets/strandlight-logo.svg" width="26" align="top" alt="" /> Featured: Strandlight
 
-<a href="https://mipuxen.github.io/strandlight/"><img src="assets/strandlight.png" alt="Strandlight" /></a>
+<a href="https://mipuxen.github.io/strandlight/"><img src="assets/strandlight.png" alt="Strandlight start screen" /></a>
 
 **Draw strings of light in the air with your hands, then play them.** The length of each string sets its voice, all sound is synthesized in code, and the camera never leaves your device.
 
-TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 bloom · 13 languages · MIDI / OSC
+- Pinch, pull and release to draw a string; sweep a finger through it to play, and see the note name light up
+- A V sign mutes, an open palm sustains, both hands play a chord
+- The camera can sit behind the strings at any brightness, with strings that keep their color
+- A life-size ghost-hand guide, 13 languages, and tested on iPhone, Mac and Samsung Android
+
+TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 bloom · MIDI / OSC
 
 [▶ Play the demo](https://mipuxen.github.io/strandlight/) · [Source](https://github.com/mipuxen/strandlight) · [How it was built](https://github.com/mipuxen/strandlight#how-it-was-built)
 
@@ -56,6 +61,8 @@ TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 bl
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**Strandlight**](https://github.com/mipuxen/strandlight) | Hand-tracking light-string instrument · [demo](https://mipuxen.github.io/strandlight/) | TypeScript, MediaPipe, Web Audio, WebGL2 |
+| [**deskwatch**](https://github.com/mipuxen/deskwatch) | One terminal dashboard for AI agents, git repos, servers and system stats. Read-only, nothing leaves the machine | Python, rich |
+| [**Bruce Luxury Rent Car**](https://github.com/mipuxen/self-study-zone) | Car rental web app: fleet, booking form, server-side pricing, masked customer data | Node.js, Express, EJS |
 | [**Ediya BlueRoad**](https://github.com/mipuxen/Ediya-Coffe-Demo) | Coffee-shop site that helps non-Korean speakers order at the counter · [demo](https://ediya-coffe-demo.vercel.app) | Next.js 14, TypeScript, three.js |
 | [**Maison Sillage**](https://github.com/mipuxen/maison-sillage) | Concept sneaker boutique with a 3D gallery wall · [demo](https://mipuxen.github.io/maison-sillage/) | React, Vite |
 | [**Zenmart**](https://github.com/mipuxen/Zenmart) | Electronics storefront built page by page from a design file | HTML, CSS |
