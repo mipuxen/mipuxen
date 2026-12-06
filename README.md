@@ -43,7 +43,7 @@ engineer:
 
 ### <img src="assets/strandlight-logo.svg" width="26" align="top" alt="" /> Featured: Strandlight
 
-<a href="https://mipuxen.github.io/strandlight/"><img src="assets/strandlight.png" alt="Strandlight start screen" /></a>
+<p align="center"><a href="https://mipuxen.github.io/strandlight/"><img src="assets/strandlight.png" width="720" alt="Strandlight start screen" /></a></p>
 
 **Draw strings of light in the air with your hands, then play them.** The length of each string sets its voice, all sound is synthesized in code, and the camera never leaves your device.
 
