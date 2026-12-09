@@ -63,7 +63,7 @@ TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 bl
 | [**Strandlight**](https://github.com/mipuxen/strandlight) | Hand-tracking light-string instrument · [demo](https://mipuxen.github.io/strandlight/) | TypeScript, MediaPipe, Web Audio, WebGL2 |
 | [**deskwatch**](https://github.com/mipuxen/deskwatch) | One terminal dashboard for AI agents, git repos, servers and system stats. Read-only, nothing leaves the machine | Python, rich |
 | [**Bruce Luxury Rent Car**](https://github.com/mipuxen/self-study-zone) | Car rental web app: fleet, booking form, server-side pricing, masked customer data | Node.js, Express, EJS |
-| [**Ediya BlueRoad**](https://github.com/mipuxen/Ediya-Coffe-Demo) | Coffee-shop site that helps non-Korean speakers order at the counter · [demo](https://ediya-coffe-demo.vercel.app) | Next.js 14, TypeScript, three.js |
+| [**BlueRoad Coffee**](https://github.com/mipuxen/blueroad-coffee) | Fictional café site that helps non-Korean speakers order at the counter · [demo](https://blueroad-coffee.vercel.app) | Next.js 14, TypeScript, three.js |
 | [**Maison Sillage**](https://github.com/mipuxen/maison-sillage) | Concept sneaker boutique with a 3D gallery wall · [demo](https://mipuxen.github.io/maison-sillage/) | React, Vite |
 | [**Zenmart**](https://github.com/mipuxen/Zenmart) | Electronics storefront built page by page from a design file | HTML, CSS |
 | [**Motorcycle Animation**](https://github.com/mipuxen/Motorcycle-Animation) | Animated SVG motorcycle with five color themes | HTML, CSS, GSAP |
