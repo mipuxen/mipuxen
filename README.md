@@ -62,7 +62,7 @@ TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 bl
 | --- | --- | --- |
 | [**Strandlight**](https://github.com/mipuxen/strandlight) | Hand-tracking light-string instrument · [demo](https://mipuxen.github.io/strandlight/) | TypeScript, MediaPipe, Web Audio, WebGL2 |
 | [**deskwatch**](https://github.com/mipuxen/deskwatch) | One terminal dashboard for AI agents, git repos, servers and system stats. Read-only, nothing leaves the machine | Python, rich |
-| [**Bruce Drive**](https://github.com/mipuxen/bruce-drive) | Luxury car rental web app: fleet, booking form, server-side pricing, admin login, 4 languages | Node.js, Express, EJS, MongoDB |
+| [**Bruce Luxury Rent Car**](https://github.com/mipuxen/self-study-zone) | Car rental web app: fleet, booking form, server-side pricing, masked customer data | Node.js, Express, EJS |
 | [**BlueRoad Coffee**](https://github.com/mipuxen/blueroad-coffee) | Fictional café site that helps non-Korean speakers order at the counter · [demo](https://blueroad-coffee.vercel.app) | Next.js 14, TypeScript, three.js |
 | [**Maison Sillage**](https://github.com/mipuxen/maison-sillage) | Concept sneaker boutique with a 3D gallery wall · [demo](https://mipuxen.github.io/maison-sillage/) | React, Vite |
 | [**Zenmart**](https://github.com/mipuxen/Zenmart) | Electronics storefront built page by page from a design file | HTML, CSS |
@@ -101,8 +101,8 @@ Also: Claude (agentic development) · MediaPipe · Web Audio · WebGL2 · GSAP �
 <p align="center">
   <a href="https://leetcode.com/u/mipuxen/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/mipuxen?theme=dark&font=Inter&ext=heatmap" />
-      <img src="https://leetcard.jacoblin.cool/mipuxen?theme=light&font=Inter&ext=heatmap" width="500" alt="LeetCode stats for mipuxen" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/mipuxen?theme=dark&font=Inter&animation=false&sheets=https://raw.githubusercontent.com/mipuxen/mipuxen/main/assets/leetcode-card-dark.css" />
+      <img src="https://leetcard.jacoblin.cool/mipuxen?theme=light&font=Inter&animation=false&sheets=https://raw.githubusercontent.com/mipuxen/mipuxen/main/assets/leetcode-card-light.css" width="500" alt="LeetCode stats for mipuxen" />
     </picture>
   </a>
 </p>

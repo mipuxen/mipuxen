@@ -1,0 +1,22 @@
+/* LeetCode card, dark: matches the profile banner (GitHub dark palette) */
+:root{--bg-0:#0d1117;--bg-1:#21262d;--bg-2:#30363d;--bg-3:#30363d;--text-0:#f5f5f5;--text-1:#8b949e;--text-2:#8b949e;--text-3:#8b949e;--color-0:#ffa116;--color-1:#3fb950;--color-2:#d29922;--color-3:#f85149}
+svg{font-family:Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+#background{rx:14px;stroke-width:1}
+#icon{transform:translate(24px,20px) scale(0.24)}
+#username{transform:translate(66px,42px)}
+#username-text{font-size:20px;font-weight:600;letter-spacing:.2px}
+#ranking{transform:translate(476px,42px);font-size:13px;font-weight:500;letter-spacing:.5px}
+#total-solved{transform:translate(34px,88px)}
+#total-solved-bg{stroke-width:7px}
+#total-solved-ring{stroke-width:7px}
+#total-solved-text{font-size:30px;font-weight:700}
+#solved{transform:translate(164px,92px)}
+#easy-solved{transform:translate(0,0)}
+#medium-solved{transform:translate(0,36px)}
+#hard-solved{transform:translate(0,72px)}
+#easy-solved-type,#medium-solved-type,#hard-solved-type{font-size:13px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase}
+#easy-solved-type{fill:var(--color-1)}
+#medium-solved-type{fill:var(--color-2)}
+#hard-solved-type{fill:var(--color-3)}
+#easy-solved-count,#medium-solved-count,#hard-solved-count{transform:translate(300px,0);font-size:13px;font-weight:500}
+#easy-solved-bg,#medium-solved-bg,#hard-solved-bg,#easy-solved-progress,#medium-solved-progress,#hard-solved-progress{stroke-width:6px}
