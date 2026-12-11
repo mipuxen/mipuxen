@@ -107,8 +107,6 @@ Also: Claude (agentic development) · MediaPipe · Web Audio · WebGL2 · GSAP �
   </a>
 </p>
 
-<p align="center"><sub>Started December 2026 · solutions in many languages, from JavaScript to C++, in <a href="https://github.com/mipuxen/art-of-trying">The Art of Trying</a></sub></p>
-
 ### How I work
 
 1. **Spec before code.** Every project starts with a written spec where each open question is decided on purpose.
