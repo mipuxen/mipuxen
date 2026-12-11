@@ -1,6 +1,5 @@
 /* LeetCode card, light: matches the profile banner (GitHub light palette) */
-:root{--bg-0:#ffffff;--bg-1:#eaeef2;--bg-2:#d0d7de;--bg-3:#d0d7de;--text-0:#1f2328;--text-1:#656d76;--text-2:#656d76;--text-3:#656d76;--color-0:#ffa116;--color-1:#1a7f37;--color-2:#bf8700;--color-3:#cf222e}
-#L{fill:#1f2328}
+:root{--bg-0:transparent;--bg-1:#eaeef2;--bg-2:#d0d7de;--bg-3:#d0d7de;--text-0:#1f2328;--text-1:#656d76;--text-2:#656d76;--text-3:#656d76;--color-0:#ffa116;--color-1:#1a7f37;--color-2:#bf8700;--color-3:#cf222e}
 svg{font-family:Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 #background{rx:14px;stroke-width:1}
 #icon{transform:translate(24px,20px) scale(0.24)}
@@ -21,3 +20,6 @@ svg{font-family:Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 #hard-solved-type{fill:var(--color-3)}
 #easy-solved-count,#medium-solved-count,#hard-solved-count{transform:translate(300px,0);font-size:13px;font-weight:500}
 #easy-solved-bg,#medium-solved-bg,#hard-solved-bg,#easy-solved-progress,#medium-solved-progress,#hard-solved-progress{stroke-width:6px}
+#C{fill:#ffa116}
+#L{fill:#ffa116}
+#dash{fill:#ffa116}
