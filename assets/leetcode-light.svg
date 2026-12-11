@@ -1,44 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="262" viewBox="0 0 560 262" role="img" aria-label="LeetCode: 4 problems solved">
-  <title>LeetCode stats for mipuxen</title>
-  <rect x="0.5" y="0.5" width="559" height="261" rx="16" fill="none" stroke="#D0D7DE"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="262" viewBox="0 0 560 262" role="img" aria-label="Bruce on LeetCode: 4 problems solved">
+  <title>Bruce on LeetCode</title>
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 20) scale(320 200)">
+      <stop offset="0" stop-color="#FFA116" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFA116" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="559" height="261" rx="18" fill="#0A0A0A" stroke="#262626"/>
+  <rect x="0.5" y="0.5" width="559" height="261" rx="18" fill="url(#glow)"/>
 
-  <!-- KS seal -->
-  <g transform="translate(28 22)">
-    <circle cx="22" cy="22" r="21" fill="none" stroke="#1F2328" stroke-width="1.4"/>
-    <circle cx="22" cy="22" r="17.5" fill="none" stroke="#1F2328" stroke-width="0.6" stroke-opacity="0.7"/>
-    <text x="22" y="27.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1F2328">KS</text>
+  <!-- LeetCode logo -->
+  <g transform="translate(28 22) scale(0.36)">
+    <path fill="#FFA116" d="M67.506,83.066 C70.000,80.576 74.037,80.582 76.522,83.080 C79.008,85.578 79.002,89.622 76.508,92.112 L65.435,103.169 C55.219,113.370 38.560,113.518 28.172,103.513 C28.112,103.455 23.486,98.920 8.227,83.957 C-1.924,74.002 -2.936,58.074 6.616,47.846 L24.428,28.774 C33.910,18.621 51.387,17.512 62.227,26.278 L78.405,39.362 C81.144,41.577 81.572,45.598 79.361,48.342 C77.149,51.087 73.135,51.515 70.395,49.300 L54.218,36.217 C48.549,31.632 38.631,32.262 33.739,37.500 L15.927,56.572 C11.277,61.552 11.786,69.574 17.146,74.829 C28.351,85.816 36.987,94.284 36.997,94.294 C42.398,99.495 51.130,99.418 56.433,94.123 L67.506,83.066 Z"/>
+    <path fill="#FAFAFA" d="M49.412,2.023 C51.817,-0.552 55.852,-0.686 58.423,1.722 C60.994,4.132 61.128,8.173 58.723,10.749 L15.928,56.572 C11.277,61.551 11.786,69.573 17.145,74.829 L36.909,94.209 C39.425,96.676 39.468,100.719 37.005,103.240 C34.542,105.760 30.506,105.804 27.990,103.336 L8.226,83.956 C-1.924,74.002 -2.936,58.074 6.617,47.846 L49.412,2.023 Z"/>
+    <path fill="#B3B3B3" d="M40.606,72.001 C37.086,72.001 34.231,69.142 34.231,65.614 C34.231,62.087 37.086,59.228 40.606,59.228 L87.624,59.228 C91.145,59.228 94,62.087 94,65.614 C94,69.142 91.145,72.001 87.624,72.001 L40.606,72.001 Z"/>
   </g>
-  <text x="84" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1F2328">Khoshimov · Bruce</text>
-  <text x="84" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="2" fill="#656D76">LEETCODE · <tspan fill="#E8890C">MIPUXEN</tspan></text>
+  <text x="72" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA">Bruce</text>
+  <text x="72" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2.6" fill="#FFA116">LEETCODE</text>
 
-  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1F2328">#5,000,001</text>
-  <text x="532" y="58" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="2" fill="#656D76">GLOBAL RANK</text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#10,000,002<set attributeName="opacity" to="1" begin="0s" end="0.214s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#9,400,682<set attributeName="opacity" to="1" begin="0.214s" end="0.278s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#8,851,275<set attributeName="opacity" to="1" begin="0.278s" end="0.342s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#8,349,611<set attributeName="opacity" to="1" begin="0.342s" end="0.406s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#7,893,520<set attributeName="opacity" to="1" begin="0.406s" end="0.470s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#7,480,832<set attributeName="opacity" to="1" begin="0.470s" end="0.534s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#7,109,376<set attributeName="opacity" to="1" begin="0.534s" end="0.598s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#6,776,983<set attributeName="opacity" to="1" begin="0.598s" end="0.662s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#6,481,483<set attributeName="opacity" to="1" begin="0.662s" end="0.726s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#6,220,704<set attributeName="opacity" to="1" begin="0.726s" end="0.790s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,992,478<set attributeName="opacity" to="1" begin="0.790s" end="0.854s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,794,634<set attributeName="opacity" to="1" begin="0.854s" end="0.918s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,625,001<set attributeName="opacity" to="1" begin="0.918s" end="0.982s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,481,410<set attributeName="opacity" to="1" begin="0.982s" end="1.046s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,361,691<set attributeName="opacity" to="1" begin="1.046s" end="1.110s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,263,673<set attributeName="opacity" to="1" begin="1.110s" end="1.174s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,185,186<set attributeName="opacity" to="1" begin="1.174s" end="1.238s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,124,061<set attributeName="opacity" to="1" begin="1.238s" end="1.302s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,078,126<set attributeName="opacity" to="1" begin="1.302s" end="1.366s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,045,212<set attributeName="opacity" to="1" begin="1.366s" end="1.430s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,023,149<set attributeName="opacity" to="1" begin="1.430s" end="1.494s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,009,767<set attributeName="opacity" to="1" begin="1.494s" end="1.558s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,002,895<set attributeName="opacity" to="1" begin="1.558s" end="1.622s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA" opacity="0">#5,000,363<set attributeName="opacity" to="1" begin="1.622s" end="1.686s"/></text>
+  <text x="532" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#FAFAFA">#5,000,001<set attributeName="opacity" to="0" begin="0s" end="1.686s"/></text>
+  <text x="532" y="58" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2.6" fill="#8A8A8A">GLOBAL RANK</text>
 
-  <line x1="28" y1="80" x2="532" y2="80" stroke="#D0D7DE"/>
+  <line x1="28" y1="80" x2="532" y2="80" stroke="#262626"/>
 
-  <circle cx="86" cy="145" r="44" fill="none" stroke="#EAEEF2" stroke-width="8"/><circle cx="86" cy="145" r="44" fill="none" stroke="#1A7F37" stroke-width="8" stroke-linecap="butt"
+  <circle cx="86" cy="145" r="44" fill="none" stroke="#1F1F1F" stroke-width="8"/><circle cx="86" cy="145" r="44" fill="none" stroke="#2CBB5D" stroke-width="8" stroke-linecap="butt"
         stroke-dasharray="203.35 276.46" stroke-dashoffset="0.00"
-        transform="rotate(-90 86 145)"/><circle cx="86" cy="145" r="44" fill="none" stroke="#BF8700" stroke-width="8" stroke-linecap="butt"
+        transform="rotate(-90 86 145)"><animate attributeName="stroke-dasharray" from="0 276.46" to="203.35 276.46" begin="0s" dur="1.75s" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1" fill="freeze"/></circle><circle cx="86" cy="145" r="44" fill="none" stroke="#FFB800" stroke-width="8" stroke-linecap="butt"
         stroke-dasharray="65.12 276.46" stroke-dashoffset="-207.35"
-        transform="rotate(-90 86 145)"/>
-  <text x="86" y="151" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1F2328">4</text>
-  <text x="86" y="170" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1.6" fill="#656D76">SOLVED</text>
+        transform="rotate(-90 86 145)"><animate attributeName="stroke-dasharray" from="0 276.46" to="65.12 276.46" begin="0s" dur="1.75s" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1" fill="freeze"/></circle>
+  <text x="86" y="151" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#FAFAFA" opacity="0">0<set attributeName="opacity" to="1" begin="0s" end="0.470s"/></text>
+  <text x="86" y="151" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#FAFAFA" opacity="0">1<set attributeName="opacity" to="1" begin="0.470s" end="0.790s"/></text>
+  <text x="86" y="151" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#FAFAFA" opacity="0">2<set attributeName="opacity" to="1" begin="0.790s" end="1.110s"/></text>
+  <text x="86" y="151" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#FAFAFA" opacity="0">3<set attributeName="opacity" to="1" begin="1.110s" end="1.430s"/></text>
+  <text x="86" y="151" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#FAFAFA">4<set attributeName="opacity" to="0" begin="0s" end="1.430s"/></text>
+  <text x="86" y="170" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="2.4" fill="#8A8A8A">SOLVED</text>
   
-    <text x="170" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#1A7F37">EASY</text>
-    <text x="532" y="112" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#656D76"><tspan fill="#1F2328" font-weight="600">3</tspan> / 979</text>
-    <rect x="170" y="120" width="362" height="6" rx="3" fill="#EAEEF2"/>
-    <rect x="170" y="120" width="6.00" height="6" rx="3" fill="#1A7F37"/>
-    <text x="170" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#BF8700">MEDIUM</text>
-    <text x="532" y="150" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#656D76"><tspan fill="#1F2328" font-weight="600">1</tspan> / 2,160</text>
-    <rect x="170" y="158" width="362" height="6" rx="3" fill="#EAEEF2"/>
-    <rect x="170" y="158" width="6.00" height="6" rx="3" fill="#BF8700"/>
-    <text x="170" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#CF222E">HARD</text>
-    <text x="532" y="188" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#656D76"><tspan fill="#1F2328" font-weight="600">0</tspan> / 999</text>
-    <rect x="170" y="196" width="362" height="6" rx="3" fill="#EAEEF2"/>
+    <text x="170" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#2CBB5D">EASY</text>
+    <text x="532" y="112" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8A8A8A" opacity="0"><tspan fill="#FAFAFA" font-weight="700">0</tspan> / 979<set attributeName="opacity" to="1" begin="0s" end="0.550s"/></text>
+  <text x="532" y="112" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8A8A8A" opacity="0"><tspan fill="#FAFAFA" font-weight="700">1</tspan> / 979<set attributeName="opacity" to="1" begin="0.550s" end="0.950s"/></text>
+  <text x="532" y="112" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8A8A8A" opacity="0"><tspan fill="#FAFAFA" font-weight="700">2</tspan> / 979<set attributeName="opacity" to="1" begin="0.950s" end="1.350s"/></text>
+  <text x="532" y="112" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8A8A8A"><tspan fill="#FAFAFA" font-weight="700">3</tspan> / 979<set attributeName="opacity" to="0" begin="0s" end="1.350s"/></text>
+    <rect x="170" y="120" width="362" height="6" rx="3" fill="#1F1F1F"/>
+    <rect x="170" y="120" width="6.00" height="6" rx="3" fill="#2CBB5D"><animate attributeName="width" from="0" to="6.00" begin="0s" dur="1.75s" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1" fill="freeze"/></rect>
+    <text x="170" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#FFB800">MEDIUM</text>
+    <text x="532" y="150" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8A8A8A" opacity="0"><tspan fill="#FAFAFA" font-weight="700">0</tspan> / 2,160<set attributeName="opacity" to="1" begin="0s" end="0.950s"/></text>
+  <text x="532" y="150" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8A8A8A"><tspan fill="#FAFAFA" font-weight="700">1</tspan> / 2,160<set attributeName="opacity" to="0" begin="0s" end="0.950s"/></text>
+    <rect x="170" y="158" width="362" height="6" rx="3" fill="#1F1F1F"/>
+    <rect x="170" y="158" width="6.00" height="6" rx="3" fill="#FFB800"><animate attributeName="width" from="0" to="6.00" begin="0s" dur="1.75s" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1" fill="freeze"/></rect>
+    <text x="170" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#EF4743">HARD</text>
+    <text x="532" y="188" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8A8A8A"><tspan fill="#FAFAFA" font-weight="700">0</tspan> / 999</text>
+    <rect x="170" y="196" width="362" height="6" rx="3" fill="#1F1F1F"/>
     
 
-  <line x1="28" y1="212" x2="532" y2="212" stroke="#D0D7DE"/>
-  <text x="28" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="1.6" fill="#656D76">STREAK  <tspan fill="#E8890C" font-weight="700">1</tspan></text>
-  <text x="280" y="240" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="1.6" fill="#656D76">ACTIVE DAYS  <tspan fill="#1F2328" font-weight="700">1</tspan></text>
-  <text x="532" y="240" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="1.6" fill="#656D76">BEGINNER → MASTER</text>
+  <line x1="28" y1="212" x2="532" y2="212" stroke="#262626"/>
+  <text x="28" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2.2" fill="#8A8A8A">STREAK  <tspan fill="#FFA116" font-weight="700">1</tspan></text>
+  <text x="280" y="240" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2.2" fill="#8A8A8A">ACTIVE DAYS  <tspan fill="#FAFAFA" font-weight="700">1</tspan></text>
+  <text x="532" y="240" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2.2" fill="#8A8A8A">BEGINNER → MASTER</text>
 </svg>
