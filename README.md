@@ -107,7 +107,7 @@ Also: Claude (agentic development) · MediaPipe · Web Audio · WebGL2 · GSAP �
   </a>
 </p>
 
-<p align="center"><sub>Started December 2026 · solutions with notes and tests in <a href="https://github.com/mipuxen/leetcode-js">leetcode-js</a></sub></p>
+<p align="center"><sub>Started December 2026 · solutions in many languages, from JavaScript to C++, in <a href="https://github.com/mipuxen/art-of-trying">The Art of Trying</a></sub></p>
 
 ### How I work
 
