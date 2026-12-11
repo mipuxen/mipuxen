@@ -101,13 +101,11 @@ Also: Claude (agentic development) · MediaPipe · Web Audio · WebGL2 · GSAP �
 <p align="center">
   <a href="https://leetcode.com/u/mipuxen/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/mipuxen?theme=dark&font=Inter&ext=heatmap" />
-      <img src="https://leetcard.jacoblin.cool/mipuxen?theme=light&font=Inter&ext=heatmap" width="500" alt="LeetCode stats for mipuxen" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/leetcode-dark.svg" />
+      <img src="assets/leetcode-light.svg" width="560" alt="LeetCode stats for mipuxen" />
     </picture>
   </a>
 </p>
-
-<p align="center"><sub>Started December 2026 · solutions with notes and tests in <a href="https://github.com/mipuxen/leetcode-js">leetcode-js</a></sub></p>
 
 ### How I work
 
