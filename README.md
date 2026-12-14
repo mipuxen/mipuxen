@@ -18,7 +18,7 @@
 ---
 
 ### About me:
- **I`m AI AGENTIC SOFTWARE ENGINEER**
+ **I do AGENTIC FULLSTACK & AI ENGINEERING**
 
 - 🤖 AI agents write fast, I review every line and own the result
 - 🔒 Privacy and security from day one
