@@ -23,7 +23,7 @@
 
 - 🤖 AI agents write fast, I review every line and own the result
 - 🔒 Privacy and security from day one
-- 🎓 Devex Academy MIT-A12 (Nov 2026 – May 2027) · 🌏 Uzbek · Korean (TOPIK 6) · English
+- 🎓 Devex Academy MIT-A12
 
 ### Projects
 
