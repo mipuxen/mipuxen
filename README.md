@@ -17,10 +17,8 @@
 
 ---
 
-### 👋 About me
-
-**I design products and build them with AI agents, from spec to live release.**
-
+### About me
+ *** AI AGENTIC SOFTWARE ENGINEER***
 - 🤖 AI agents write fast, I review every line and own the result
 - 🔒 Privacy and security from day one
 - 🎓 Devex Academy MIT-A12
