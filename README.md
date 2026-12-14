@@ -17,8 +17,9 @@
 
 ---
 
-### About me
- *** AI AGENTIC SOFTWARE ENGINEER***
+### About me:
+ **I`m AI AGENTIC SOFTWARE ENGINEER**
+
 - 🤖 AI agents write fast, I review every line and own the result
 - 🔒 Privacy and security from day one
 - 🎓 Devex Academy MIT-A12
