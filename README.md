@@ -6,7 +6,6 @@
 
 <br /><br />
 
-<a href="https://mipuxen.github.io/strandlight/"><img src="https://img.shields.io/badge/Strandlight-Live_demo-111111?style=for-the-badge&labelColor=444444" alt="Strandlight live demo" /></a>
 <a href="https://github.com/mipuxen?tab=repositories"><img src="https://img.shields.io/badge/Projects-Repositories-111111?style=for-the-badge&labelColor=444444" alt="Repositories" /></a>
 <a href="https://github.com/mipuxen/strandlight#how-it-was-built"><img src="https://img.shields.io/badge/How_I_build-With_AI_agents-111111?style=for-the-badge&labelColor=444444" alt="How I build" /></a>
 
@@ -22,23 +21,15 @@
 
 **I design products and build them with AI agents, from spec to live release.**
 
-- 🎹 Creator of **[Strandlight](https://github.com/mipuxen/strandlight)**: play strings of light with your hands
 - 🤖 AI agents write fast, I review every line and own the result
 - 🔒 Privacy and security from day one
 - 🎓 Devex Academy MIT-A12 (Nov 2026 – May 2027) · 🌏 Uzbek · Korean (TOPIK 6) · English
-
-### <img src="assets/strandlight-logo.svg" width="26" align="top" alt="" /> Featured: Strandlight
-
-<p align="center"><a href="https://mipuxen.github.io/strandlight/"><img src="assets/strandlight-2026-12.png" width="720" alt="Strandlight start screen" /></a></p>
-
-<p align="center"><b>Draw strings of light in the air, then play them.</b> Camera never leaves your device.<br />
-<a href="https://mipuxen.github.io/strandlight/">▶ Demo</a> · <a href="https://github.com/mipuxen/strandlight">Source</a> · <a href="https://github.com/mipuxen/strandlight#how-it-was-built">How it was built</a></p>
 
 ### Projects
 
 | Project | What | Stack |
 | --- | --- | --- |
-| [**Strandlight**](https://github.com/mipuxen/strandlight) | Hand-tracking light instrument | TS, MediaPipe, WebGL2 |
+| [**Strandlight**](https://github.com/mipuxen/strandlight) | Hand-tracking light instrument · [demo](https://mipuxen.github.io/strandlight/) | TS, MediaPipe, WebGL2 |
 | [**deskwatch**](https://github.com/mipuxen/deskwatch) | Local terminal dashboard | Python, rich |
 | [**Bruce Drive**](https://github.com/mipuxen/bruce-drive) | Luxury car rental app | Express, EJS, MongoDB |
 | [**BlueRoad Coffee**](https://github.com/mipuxen/blueroad-coffee) | Café ordering helper · [demo](https://blueroad-coffee.vercel.app) | Next.js, three.js |
