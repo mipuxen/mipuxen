@@ -18,83 +18,41 @@
 
 ---
 
-### About me
+### 👋 About me
 
-I design products and build them with AI agents, from the first spec to a live, documented release.
+**I design products and build them with AI agents, from spec to live release.**
 
-- **Creator of [Strandlight](https://github.com/mipuxen/strandlight)**, a browser instrument where you draw strings of light in the air with your hands and play them
-- I like the space where **AI agents meet real products**: I direct tools like Claude, review every stage and can explain every line
-- I treat **privacy and security as requirements**: least data, strict CSP, pinned dependencies, tests in CI
-- Currently **learning at Devex Academy (MIT-A12)**: one project at a time
-
-```yaml
-engineer:
-  name: "Khoshimov Shukhratbek"
-  alias: "Bruce"
-  title: "Learning to become an AI Agentic Software Engineer"
-  focus:
-    - "Agentic development: spec → agents → review → release"
-    - "Interactive web: real-time input, Web Audio, WebGL, hand tracking"
-    - "Full-stack TypeScript: React, Next.js, Node.js"
-  workflow: ["spec first", "decisions with reasons", "every line reviewed", "security from day one"]
-  languages: ["Uzbek (native)", "Korean (fluent, TOPIK 6)", "English (fluent)", "Russian (basic)"]
-  learning_at: "Devex Academy, MIT-A12 (Nov 2026 – May 2027)"
-```
+- 🎹 Creator of **[Strandlight](https://github.com/mipuxen/strandlight)**: play strings of light with your hands
+- 🤖 AI agents write fast, I review every line and own the result
+- 🔒 Privacy and security from day one
+- 🎓 Devex Academy MIT-A12 (Nov 2026 – May 2027) · 🌏 Uzbek · Korean (TOPIK 6) · English
 
 ### <img src="assets/strandlight-logo.svg" width="26" align="top" alt="" /> Featured: Strandlight
 
 <p align="center"><a href="https://mipuxen.github.io/strandlight/"><img src="assets/strandlight-2026-12.png" width="720" alt="Strandlight start screen" /></a></p>
 
-**Draw strings of light in the air with your hands, then play them.** The length of each string sets its voice, all sound is synthesized in code, and the camera never leaves your device.
-
-- Pinch, pull and release to draw a string; sweep a finger through it to play, and see the note name light up
-- A V sign mutes, an open palm sustains, both hands play a chord
-- The camera can sit behind the strings at any brightness, with strings that keep their color
-- A life-size ghost-hand guide, 13 languages, and tested on iPhone, Mac and Samsung Android
-
-TypeScript · MediaPipe in a Web Worker · Web Audio + AudioWorklet · WebGL2 bloom · MIDI / OSC
-
-[▶ Play the demo](https://mipuxen.github.io/strandlight/) · [Source](https://github.com/mipuxen/strandlight) · [How it was built](https://github.com/mipuxen/strandlight#how-it-was-built)
+<p align="center"><b>Draw strings of light in the air, then play them.</b> Camera never leaves your device.<br />
+<a href="https://mipuxen.github.io/strandlight/">▶ Demo</a> · <a href="https://github.com/mipuxen/strandlight">Source</a> · <a href="https://github.com/mipuxen/strandlight#how-it-was-built">How it was built</a></p>
 
 ### Projects
 
-| Project | What it is | Stack |
+| Project | What | Stack |
 | --- | --- | --- |
-| [**Strandlight**](https://github.com/mipuxen/strandlight) | Hand-tracking light-string instrument · [demo](https://mipuxen.github.io/strandlight/) | TypeScript, MediaPipe, Web Audio, WebGL2 |
-| [**deskwatch**](https://github.com/mipuxen/deskwatch) | One terminal dashboard for AI agents, git repos, servers and system stats. Read-only, nothing leaves the machine | Python, rich |
-| [**Bruce Drive**](https://github.com/mipuxen/bruce-drive) | Luxury car rental web app: fleet, booking form, server-side pricing, admin login, 4 languages | Node.js, Express, EJS, MongoDB |
-| [**BlueRoad Coffee**](https://github.com/mipuxen/blueroad-coffee) | Fictional café site that helps non-Korean speakers order at the counter · [demo](https://blueroad-coffee.vercel.app) | Next.js 14, TypeScript, three.js |
-| [**Maison Sillage**](https://github.com/mipuxen/maison-sillage) | Concept sneaker boutique with a 3D gallery wall · [demo](https://mipuxen.github.io/maison-sillage/) | React, Vite |
-| [**Zenmart**](https://github.com/mipuxen/Zenmart) | Electronics storefront built page by page from a design file | HTML, CSS |
-| [**Motorcycle Animation**](https://github.com/mipuxen/Motorcycle-Animation) | Animated SVG motorcycle with five color themes | HTML, CSS, GSAP |
-| [**Stark Calculator**](https://github.com/mipuxen/Ironman-Animation-Calculator) | Iron Man / J.A.R.V.I.S. themed calculator | Vanilla JS |
+| [**Strandlight**](https://github.com/mipuxen/strandlight) | Hand-tracking light instrument | TS, MediaPipe, WebGL2 |
+| [**deskwatch**](https://github.com/mipuxen/deskwatch) | Local terminal dashboard | Python, rich |
+| [**Bruce Drive**](https://github.com/mipuxen/bruce-drive) | Luxury car rental app | Express, EJS, MongoDB |
+| [**BlueRoad Coffee**](https://github.com/mipuxen/blueroad-coffee) | Café ordering helper · [demo](https://blueroad-coffee.vercel.app) | Next.js, three.js |
+| [**Maison Sillage**](https://github.com/mipuxen/maison-sillage) | Sneaker boutique · [demo](https://mipuxen.github.io/maison-sillage/) | React, Vite |
+| [**Zenmart**](https://github.com/mipuxen/Zenmart) | Electronics storefront | HTML, CSS |
+| [**Motorcycle Animation**](https://github.com/mipuxen/Motorcycle-Animation) | Animated SVG motorcycle | GSAP |
+| [**Stark Calculator**](https://github.com/mipuxen/Ironman-Animation-Calculator) | J.A.R.V.I.S. calculator | Vanilla JS |
 
 ### Tech stack
 
-**Languages & frameworks**
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,vite,threejs,html,css&perline=10&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,vite,threejs,html,css&perline=10&theme=light" alt="TypeScript, JavaScript, React, Next.js, Node.js, NestJS, Vite, three.js, HTML, CSS" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,vite,threejs,html,css,git,github,githubactions,vercel,figma,vscode&perline=8&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,vite,threejs,html,css,git,github,githubactions,vercel,figma,vscode&perline=8&theme=light" alt="TypeScript, JavaScript, React, Next.js, Node.js, NestJS, Vite, three.js, HTML, CSS, Git, GitHub, GitHub Actions, Vercel, Figma, VS Code" />
 </picture>
-
-<sub>Node.js and NestJS: learning at Devex Academy (MIT-A12), in progress.</sub>
-
-**Tools & delivery**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,vercel,figma,vscode&perline=9&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,figma,vscode&perline=9&theme=light" alt="Git, GitHub, GitHub Actions, Vercel, Figma, VS Code" />
-</picture>
-
-Also: Claude (agentic development) · MediaPipe · Web Audio · WebGL2 · GSAP · Vitest
-
-### Learning
-
-| Program | When | Status |
-| --- | --- | --- |
-| **Agentic Fullstack & AI Engineering** · Devex Academy, group MIT-A12 | Nov 2026 – May 2027 | In progress |
-| **Frontend Web Development (Foundation)** · Mashaqqat, group Flexy-23 | Aug – Oct 2026 | Completed · final project: [Zenmart](https://github.com/mipuxen/Zenmart) |
 
 ### Problem solving
 
@@ -107,13 +65,6 @@ Also: Claude (agentic development) · MediaPipe · Web Audio · WebGL2 · GSAP �
   </a>
 </p>
 
-### How I work
-
-1. **Spec before code.** Every project starts with a written spec where each open question is decided on purpose.
-2. **AI as a pair-programmer, not autopilot.** Agents write fast; I set direction, review every stage and own the result.
-3. **Verified, not assumed.** Unit tests, CI gates and CodeQL before anything ships, and a README that says plainly what is and is not tested yet.
-4. **Ship it.** Live demos, clean commit history, docs that someone else can follow.
-
 ---
 
 <div align="center">
@@ -122,5 +73,5 @@ Also: Claude (agentic development) · MediaPipe · Web Audio · WebGL2 · GSAP �
   <img src="assets/seal-light.svg" width="90" alt="KS seal" />
 </picture>
 <br />
-<sub>Ask me about agentic development, interactive web and building in public.</sub>
+<sub>Ask me about agentic development and interactive web.</sub>
 </div>
