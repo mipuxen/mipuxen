@@ -1,86 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Khoshimov Shukhratbek &quot;Bruce&quot; — learning to become an AI Agentic Software Engineer" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Khoshimov Shukhratbek &quot;Bruce&quot; — learning to become an AI Agentic Software Engineer">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#060B1A"/><stop offset="1" stop-color="#0E1A3A"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/>
-    </linearGradient>
-    <!-- name shimmer: a bright band sweeps across the name -->
-    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="300" y2="0">
-      <stop offset="0" stop-color="#E6F1FF"/>
-      <stop offset="0.45" stop-color="#E6F1FF"/>
-      <stop offset="0.5" stop-color="#22D3EE"/>
-      <stop offset="0.55" stop-color="#E6F1FF"/>
-      <stop offset="1" stop-color="#E6F1FF"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="0;1300" dur="4s" begin="1.2s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0.18"/>
-    </linearGradient>
-    <radialGradient id="halo">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
     <clipPath id="type">
       <rect x="336" y="200" width="0" height="40">
         <animate attributeName="width" begin="1.1s" dur="2.4s" values="0;17;35;52;70;87;105;122;140;157;174;192;209;227;244;262;279;297;314;331;349;366;384;401;419;436;454;471;489;506;523;541;558;576;593;611;628;646;663;680;698;715;733;750;768;785;803;820" calcMode="discrete" fill="freeze"/>
       </rect>
     </clipPath>
   </defs>
-  <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
-  <rect x="0.5" y="0.5" width="1199" height="359" rx="20" fill="none" stroke="#1E3A8A"/>
+  <rect width="1200" height="360" rx="20" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="20" fill="none" stroke="#E5E5E5"/>
 
-  <!-- KS seal: pulsing halo + rotating dashed ring -->
-  <g transform="translate(200 180)">
-    <circle r="120" fill="url(#halo)">
-      <animate attributeName="r" values="105;130;105" dur="3s" repeatCount="indefinite"/>
-    </circle>
-    <g fill="none" stroke="url(#accent)" filter="url(#glow)">
-      <circle r="92" stroke-width="2.5"/>
-      <circle r="102" stroke-width="1.5" stroke-dasharray="4 10" opacity="0.8">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="84" stroke-width="0.8" stroke-dasharray="120 60" opacity="0.9">
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="6s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="56" stroke-width="0.8"/>
-    </g>
+  <!-- KS seal -->
+  <g transform="translate(200 180)" fill="none" stroke="#0A0A0A">
+    <circle r="92" stroke-width="2"/>
+    <circle r="84" stroke-width="0.75"/>
+    <circle r="56" stroke-width="0.75"/>
   </g>
-  <text x="200" y="196" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" fill="url(#accent)" filter="url(#glow)">KS</text>
-  <line x1="180" y1="210" x2="220" y2="210" stroke="#22D3EE" stroke-width="1"/>
+  <text x="200" y="196" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#0A0A0A">KS</text>
+  <line x1="180" y1="210" x2="220" y2="210" stroke="#0A0A0A" stroke-width="0.75"/>
 
-  <!-- strand with a light pulse travelling along it -->
-  <path d="M 340 300 C 520 300, 720 286, 1110 250" fill="none" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.2"/>
-  <path d="M 340 300 C 520 300, 720 286, 1110 250" fill="none" stroke="#22D3EE" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="90 1000" filter="url(#glow)">
-    <animate attributeName="stroke-dashoffset" values="90;-1000" dur="2.8s" repeatCount="indefinite"/>
+  <!-- a single quiet strand -->
+  <path d="M 340 300 C 520 300, 720 286, 1110 250" fill="none" stroke="#0A0A0A" stroke-opacity="0.18" stroke-width="1.2">
+    <animate attributeName="d" dur="4s" repeatCount="indefinite"
+      values="M 340 300 C 520 300, 720 286, 1110 250;M 340 300 C 520 306, 720 280, 1110 250;M 340 300 C 520 300, 720 286, 1110 250"/>
   </path>
-  <circle cx="340" cy="300" r="3" fill="#22D3EE"/>
-  <circle cx="1110" cy="250" r="3" fill="#22D3EE"/>
+  <circle cx="340" cy="300" r="2.5" fill="#0A0A0A" fill-opacity="0.5"/>
+  <circle cx="1110" cy="250" r="2.5" fill="#0A0A0A" fill-opacity="0.5"/>
 
   <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
-    <text x="340" y="128" font-size="15" letter-spacing="5" fill="#22D3EE" opacity="0">HEY, I'M BRUCE
+    <!-- 1. lines appear one after another -->
+    <text x="340" y="128" font-size="15" letter-spacing="5" fill="#6B6B6B" opacity="0">HEY, I'M BRUCE
       <animate attributeName="opacity" begin="0.1s" dur="0.5s" from="0" to="1" fill="freeze"/>
       <animateTransform attributeName="transform" type="translate" begin="0.1s" dur="0.5s" from="0 8" to="0 0" fill="freeze"/>
     </text>
-    <text x="337" y="188" font-size="50" font-weight="700" letter-spacing="-0.5" fill="url(#shine)" opacity="0">Khoshimov Shukhratbek
+    <text x="337" y="188" font-size="50" font-weight="600" letter-spacing="-0.5" fill="#0A0A0A" opacity="0">Khoshimov Shukhratbek
       <animate attributeName="opacity" begin="0.5s" dur="0.6s" from="0" to="1" fill="freeze"/>
       <animateTransform attributeName="transform" type="translate" begin="0.5s" dur="0.6s" from="0 8" to="0 0" fill="freeze"/>
     </text>
-    <text x="340" y="228" font-size="17" letter-spacing="4" clip-path="url(#type)"><tspan fill="#7D8FB3">LEARNING TO BECOME </tspan><tspan fill="#22D3EE" font-weight="700">AI AGENTIC SOFTWARE ENGINEER</tspan><tspan fill="#22D3EE">&#160;&#9612;<animate attributeName="opacity" begin="3.5s" dur="1s" values="1;0;1" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
+
+    <!-- 2. the title types itself, the cursor keeps blinking -->
+    <text x="340" y="228" font-size="17" letter-spacing="4" clip-path="url(#type)"><tspan fill="#6B6B6B">LEARNING TO BECOME </tspan><tspan fill="#0A0A0A">AI AGENTIC SOFTWARE ENGINEER</tspan><tspan fill="#0A0A0A">&#160;&#9612;<animate attributeName="opacity" begin="3.5s" dur="1s" values="1;0;1" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
+
+    <!-- 3. the bottom line takes turns, three lines, 5 s each -->
     <g opacity="0">
       <animate attributeName="opacity" begin="3.6s" dur="0.6s" from="0" to="1" fill="freeze"/>
-      <text x="340" y="262" font-size="15" fill="#7D8FB3">Spec first. Every line reviewed. Security from day one.
+      <text x="340" y="262" font-size="15" fill="#6B6B6B">Spec first. Every line reviewed. Security from day one.
         <animate attributeName="opacity" begin="3.6s" dur="15s" values="1;1;0;0;1" keyTimes="0;0.3;0.333;0.967;1" repeatCount="indefinite"/>
       </text>
-      <text x="340" y="262" font-size="15" fill="#7D8FB3" opacity="0">MIT-A12 student. Learning every day, one project at a time.
+      <text x="340" y="262" font-size="15" fill="#6B6B6B" opacity="0">MIT-A12 student. Learning every day, one project at a time.
         <animate attributeName="opacity" begin="3.6s" dur="15s" values="0;0;1;1;0;0" keyTimes="0;0.3;0.333;0.633;0.667;1" repeatCount="indefinite"/>
       </text>
-      <text x="340" y="262" font-size="15" fill="#7D8FB3" opacity="0">Small steps, every day.
+      <text x="340" y="262" font-size="15" fill="#6B6B6B" opacity="0">Small steps, every day.
         <animate attributeName="opacity" begin="3.6s" dur="15s" values="0;0;1;1;0" keyTimes="0;0.633;0.667;0.967;1" repeatCount="indefinite"/>
       </text>
     </g>
   </g>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2OWNlNDZmNi1hNjU4LTQ2M2QtYmMwNi0wOTdmMjM5ZTBmZjYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMA9aVr8VCtsdfg601R3pb8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjMDgyN2ZhZS1kZGQxLTQ4NDUtYTg1Ny02ZjI4NGJhYmE4OGNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo03RVKcPi0njbWa/0Ezcf8wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggB12x+6Nge90M3oLi3uqTsHKRwx9C6IoTqn8wLisy5ZakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGsK9mB1yHefw6CFuXC5ox0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIP/raLje4DDfnMnyT48xND4n5RG9yl5Gnlz0LHxQsiqiZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GResZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjY5Y2U0NmY2LWE2NTgtNDYzZC1iYzA2LTA5N2YyMzllMGZmNi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjYxNjU0NGMzLWI2MjgtNGU4Yy05MjI2LWYwN2RiY2IzNzk2M3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAHXbH7o2B73QzeguLe6pOwcpHDH0LoihOqfzAuKzLllqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg7B8ba7T/zYdM2GByEHBmvV2z0JlmL6eFGtH6dOsl3/yiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggjMBYLWdNVUQhtISLuwYzt5js3Oqb1aX8W98cG0i45CB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQG26pw+l090oYgcGOIxDSbLxsPxgA6fpeFDUdemwqnuB9hqPeswV7TKG5tlCt1tjLnrBYJe5o+ezGZO9GLCiKzY=</c2pa:manifest></metadata></svg>
+</svg>
