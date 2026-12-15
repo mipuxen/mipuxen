@@ -1,19 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="180" height="180" role="img" aria-label="KS seal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="180" height="180" role="img" aria-label="SH seal">
   <defs>
     <path id="top" d="M 34 120 A 86 86 0 0 1 206 120"/>
     <path id="bottom" d="M 30 120 A 90 90 0 0 0 210 120"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+    <radialGradient id="bg"><stop offset="0" stop-color="#0E1A3A"/><stop offset="1" stop-color="#060B1A"/></radialGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <circle cx="120" cy="120" r="116" fill="#FFFFFF"/>
-  <circle cx="120" cy="120" r="112" fill="none" stroke="#0A0A0A" stroke-width="2"/>
-  <circle cx="120" cy="120" r="104" fill="none" stroke="#0A0A0A" stroke-width="0.75"/>
-  <circle cx="120" cy="120" r="68" fill="none" stroke="#0A0A0A" stroke-width="0.75"/>
-  <text font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="3" fill="#0A0A0A">
+  <circle cx="120" cy="120" r="116" fill="url(#bg)"/>
+  <circle cx="120" cy="120" r="66" fill="url(#halo)"><animate attributeName="r" values="56;72;56" dur="3s" repeatCount="indefinite"/></circle>
+  <g fill="none" stroke="url(#accent)" filter="url(#glow)">
+    <circle cx="120" cy="120" r="112" stroke-width="2"/>
+    <circle cx="120" cy="120" r="104" stroke-width="1" stroke-dasharray="3 7"><animateTransform attributeName="transform" type="rotate" from="0 120 120" to="360 120 120" dur="16s" repeatCount="indefinite"/></circle>
+    <circle cx="120" cy="120" r="68" stroke-width="0.9" stroke-dasharray="90 40"><animateTransform attributeName="transform" type="rotate" from="360 120 120" to="0 120 120" dur="8s" repeatCount="indefinite"/></circle>
+  </g>
+  <text font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="3" fill="#E6F1FF">
     <textPath href="#top" startOffset="50%" text-anchor="middle">KHOSHIMOV SHUKHRATBEK</textPath>
   </text>
-  <text font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" letter-spacing="2.4" fill="#0A0A0A" fill-opacity="0.7" dominant-baseline="hanging">
+  <text font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" letter-spacing="2.4" fill="#22D3EE" dominant-baseline="hanging">
     <textPath href="#bottom" startOffset="50%" text-anchor="middle">AI AGENTIC SOFTWARE ENGINEER</textPath>
   </text>
-  <text x="120" y="136" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="400" fill="#0A0A0A">KS</text>
-  <line x1="98" y1="150" x2="142" y2="150" stroke="#0A0A0A" stroke-width="0.75"/>
-  <text x="120" y="166" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9" letter-spacing="3" fill="#0A0A0A" fill-opacity="0.7">MMXXVI</text>
+  <text x="120" y="136" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" fill="url(#accent)" filter="url(#glow)">SH</text>
+  <line x1="98" y1="150" x2="142" y2="150" stroke="#22D3EE" stroke-width="1"/>
+  <text x="120" y="166" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9" letter-spacing="3" fill="#7D8FB3">MMXXVI</text>
 </svg>

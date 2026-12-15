@@ -60,7 +60,7 @@
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/seal-dark.svg" />
-  <img src="assets/seal-light.svg" width="90" alt="KS seal" />
+  <img src="assets/seal-light.svg" width="90" alt="SH seal" />
 </picture>
 <br />
 <sub>Ask me about agentic development and interactive web.</sub>
